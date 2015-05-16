@@ -25,7 +25,7 @@ Modifies the color of the surrounded text.
 ``[size=1]resized (use 1-7)[/size]``  
 Resizes the surrounded text, on a scale of 1 to 7.
 
-``[quote]quote[/quote]``
+``[quote]quote[/quote]``  
 Makes the surround text clearly noticeable.
 
 ``[youtube]http://www.youtube.com/watch?v=fgtxb9yBggc[/youtube]``  
