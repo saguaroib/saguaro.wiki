@@ -1,4 +1,4 @@
-BBCode functionality is available by using included [plugins/bbcode.php](//github.com/spootTheLousy/saguaro/blob/master/plugins/bbcode.php).
+BBCode functionality is available from the included [plugins/bbcode.php](//github.com/spootTheLousy/saguaro/blob/master/plugins/bbcode.php).
 
 **USE_BBCODE** in the [configuration file](//github.com/spootTheLousy/saguaro/blob/master/config.php) must be enabled before using.
 
