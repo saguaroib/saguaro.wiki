@@ -23,3 +23,5 @@ To submit:
 3. Place the translation in the **lang** folder at the root.
 4. Rename it to be as accurate as possible according to [ISO 639‑1](//wikipedia.org/wiki/ISO_639-1).
 5. Submit a [pull request](//github.com/spootTheLousy/saguaro/compare/).
+
+**TIP:** As of 89eebb08119fb5e6e7028be9c76e2a9352fb27a0 languages other than *en-us* inherit untranslated lines from *en-us* ensuring everything has a translation.
