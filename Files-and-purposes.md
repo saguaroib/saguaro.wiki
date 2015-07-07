@@ -1,5 +1,5 @@
 =========================================
-====A list of files and what they are====
+=A list of files and what they are=
 =========================================
 ## Essential files
 
