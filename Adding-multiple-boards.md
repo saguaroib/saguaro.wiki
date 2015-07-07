@@ -1,0 +1,1 @@
+Set up multiple boards by creating new directories and placing the files in it. Boards can share the same SQL database (SQLDB), but not the same table (SQLLOG). SQLBANLOG should be the same value for all boards to ensure board-based banning functions properly.
