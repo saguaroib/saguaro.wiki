@@ -8,7 +8,7 @@ If you just want a quick list of links, here's an example:
 For a list like this:
 [a / b / c]
 You need to enter this into S_BOARDLIST:
-[<a href="/a/">a</a> / <a href="/b/">b</a> / <a href="/c/">c</a>]
+    [<a href="/a/">a</a> / <a href="/b/">b</a> / <a href="/c/">c</a>]
 This assumes your boards are directly after the root, IE: mysite.com/b/, not mysite.com/saguaro/b/
 
 [If you want any more help than this with making the board links, Google 'HTML Tutorial'](http://www.w3schools.com/html/html_links.asp)
