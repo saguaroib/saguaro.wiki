@@ -15,8 +15,8 @@
  * This file references your language files, defaulting the language to English.
 * [lang/en-us.php](//github.com/spootTheLousy/saguaro/blob/master/lang/en-us.php)
  * This file is the English language file, only necessary to edit for customization.
-* [gif2png](//github.com/spootTheLousy/saguaro/blob/master/gif2png)
- * Creates the static thumbnail for animated (GIF) images.
+* <s> [gif2png](//github.com/spootTheLousy/saguaro/blob/master/gif2png)</s>
+ * <s> Creates the static thumbnail for animated (GIF) images.</s> RIP 1999-2015
 * [plugins/php_captcha.php](//github.com/spootTheLousy/saguaro/blob/master/plugins/php_captcha.php)
  * This creates captcha images.
 * [plugins/jquery/styleswitch.js](//github.com/spootTheLousy/saguaro/blob/master/plugins/jquery/styleswitch.js)
