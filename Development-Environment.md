@@ -7,7 +7,7 @@ Recommended setup:
 | ------ | ---- | :--------: | :---------------: | :-----: |
 | [Ubuntu Server](http://www.ubuntu.com/download/server) | ~580MB+ | Yes | No | Yes |
 | [LAMP Stack](https://www.turnkeylinux.org/lampstack) | 204MB | Yes | No | Yes |
-| [DamnSmallLinux](http://damnsmalllinux.org/) + [XAMPP](https://www.apachefriends.org/) | 50MB + 126MB | No | Yes | No |
+| [DSL](http://damnsmalllinux.org/) + [XAMPP](https://www.apachefriends.org/) | 50 + 126MB | No | Yes | No |
 | [LAMPPIX](http://lamppix.tinowagner.com/) | ~157-204MB | Yes | Yes | No |
 
 
