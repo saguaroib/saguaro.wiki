@@ -1,9 +1,9 @@
 Recommended setup:
 ---
 - [VirtualBox](https://www.virtualbox.org/) or similar.
- - [Ubuntu Server](http://www.ubuntu.com/download/server) (Large, automated LAMP install)
- - [DamnSmallLinux](http://damnsmalllinux.org/) + [XAMPP](https://www.apachefriends.org/) (Quick, small)
- - [LAMPPIX](http://lamppix.tinowagner.com/) (Quick, automated, small)
+ - [Ubuntu Server](http://www.ubuntu.com/download/server) (Large, automated LAMP install, no GUI by default)
+ - [DamnSmallLinux](http://damnsmalllinux.org/) + [XAMPP](https://www.apachefriends.org/) (Quick, small, GUI)
+ - [LAMPPIX](http://lamppix.tinowagner.com/) (Quick, automated, small, GUI)
 
 VirtualBox tips:
 ----
