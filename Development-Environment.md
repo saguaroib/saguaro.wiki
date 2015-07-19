@@ -3,7 +3,7 @@ Recommended setup:
 - [VirtualBox](https://www.virtualbox.org/) or similar.
 - One of the following:
 
-| Distro | Size | Automated? | GUI? (by default) | Support |    
+| Distro | Size | Automated? | GUI? (default) | Support |    
 | ------ | ---- | :--------: | :---------------: | :-----: |
 | [Ubuntu Server](http://www.ubuntu.com/download/server) | ~580MB+ | Yes | No | Yes |
 | [LAMP Stack](https://www.turnkeylinux.org/lampstack) | 204MB | Yes | No | Yes |
