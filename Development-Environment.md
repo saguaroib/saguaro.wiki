@@ -5,8 +5,8 @@ Recommended setup:
 
 | Distro | Size | Automated | GUI (default) | Support |    
 | ------ | ---- | :--------: | :---------------: | :-----: |
-| [Ubuntu Server](http://www.ubuntu.com/download/server) | 580MB | ✔ | ✘ | ✔ |
-| [LAMP Stack](https://www.turnkeylinux.org/lampstack) | 204MB | ✔ | ✘ | ✔ |
+| [Ubuntu Server](http://www.ubuntu.com/download/server) | 580MB | ✔ | ✘ | [✔](http://www.ubuntu.com/download/server) |
+| [LAMP Stack](https://www.turnkeylinux.org/lampstack) | 204MB | ✔ | ✘ | [✔](http://www.turnkeylinux.org/docs/automatic-security-updates) |
 | [LAMPPIX](http://lamppix.tinowagner.com/) | 204MB | ✔ | ✔ | ✘ |
 | [DSL](http://damnsmalllinux.org/) + [XAMPP](https://www.apachefriends.org/) | 50+126MB | ✘ | ✔ | ✘ |
 
