@@ -8,7 +8,7 @@ Recommended setup:
 | [Ubuntu Server](http://www.ubuntu.com/download/server) | 580MB | ✔ | ✘ | ✔ |
 | [LAMP Stack](https://www.turnkeylinux.org/lampstack) | 204MB | ✔ | ✘ | ✔ |
 | [LAMPPIX](http://lamppix.tinowagner.com/) | 204MB | ✔ | ✔ | ✘ |
-| [DSL](http://damnsmalllinux.org/) + [XAMPP](https://www.apachefriends.org/) | 50 + 126MB | ✘ | ✔ | ✘ |
+| [DSL](http://damnsmalllinux.org/) + [XAMPP](https://www.apachefriends.org/) | 50+126MB | ✘ | ✔ | ✘ |
 
 VirtualBox tips:
 ----
