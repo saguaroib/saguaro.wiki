@@ -3,12 +3,12 @@ Recommended setup:
 - [VirtualBox](https://www.virtualbox.org/) or similar.
 - One of the following:
 
-| Distro | Size | Automated? | GUI? (by default) | Support |    
+| Distro | Size | Automated | GUI (default) | Support |    
 | ------ | ---- | :--------: | :---------------: | :-----: |
-| [Ubuntu Server](http://www.ubuntu.com/download/server) | ~580MB+ | Yes | No | Yes |
-| [LAMP Stack](https://www.turnkeylinux.org/lampstack) | 204MB | Yes | No | Yes |
-| [DSL](http://damnsmalllinux.org/) + [XAMPP](https://www.apachefriends.org/) | 50 + 126MB | No | Yes | No |
-| [LAMPPIX](http://lamppix.tinowagner.com/) | ~157-204MB | Yes | Yes | No |
+| [Ubuntu Server](http://www.ubuntu.com/download/server) | ~580MB+ | ✔ | ✘ | ✔ |
+| [LAMP Stack](https://www.turnkeylinux.org/lampstack) | 204MB | ✔ | ✘ | ✔ |
+| [DSL](http://damnsmalllinux.org/) + [XAMPP](https://www.apachefriends.org/) | 50 + 126MB | ✘ | ✔ | ✘ |
+| [LAMPPIX](http://lamppix.tinowagner.com/) | ~157-204MB | ✔ | ✔ | ✘ |
 
 
 VirtualBox tips:
