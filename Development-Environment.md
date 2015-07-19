@@ -10,6 +10,10 @@ Recommended setup:
 | [LAMPPIX](http://lamppix.tinowagner.com/) | 204MB | ✔ | ✔ | ✘ |
 | [DSL](http://damnsmalllinux.org/) + [XAMPP](https://www.apachefriends.org/) | 50+126MB | ✘ | ✔ | ✘ |
 
+**Troubleshooting notes:**
+
+ - *LAMP Stack* does not include GD (*php5-gd*) by default.
+
 VirtualBox tips:
 ----
 - Use [VBoxHeadlessTray](http://www.toptensoftware.com/VBoxHeadlessTray/) to keep the running instance out of sight.
