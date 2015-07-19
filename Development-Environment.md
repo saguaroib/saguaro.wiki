@@ -1,10 +1,15 @@
 Recommended setup:
 ---
 - [VirtualBox](https://www.virtualbox.org/) or similar.
- - [Ubuntu Server](http://www.ubuntu.com/download/server) (Large, automated LAMP install, no GUI by default)
- - [LAMP Stack](https://www.turnkeylinux.org/lampstack) (Small)
- - [DamnSmallLinux](http://damnsmalllinux.org/) + [XAMPP](https://www.apachefriends.org/) (Quick, small, GUI)
- - [LAMPPIX](http://lamppix.tinowagner.com/) (Quick, automated, small, GUI)
+- One of the following:
+
+| Distro | Size | Automated? | GUI (default)? | Support |    
+| ------ | ---- | :--------: | :---------------: | :-----: |
+| [Ubuntu Server](http://www.ubuntu.com/download/server) | ~580MB+ | Yes | No | Yes |
+| [LAMP Stack](https://www.turnkeylinux.org/lampstack) | 204MB | Yes | No | Yes |
+| [DamnSmallLinux](http://damnsmalllinux.org/) + [XAMPP](https://www.apachefriends.org/) | 50MB + 126MB | No | Yes | No |
+| [LAMPPIX](http://lamppix.tinowagner.com/) | ~157-204MB | Yes | Yes | No |
+
 
 VirtualBox tips:
 ----
