@@ -15,10 +15,10 @@ Recommended setup:
 
 VirtualBox Alternatives: (standalone)
 ----
-| Software | DL Size | Automated | System |
-| -------- | ------- | :-------: | :----: |
-| [WAMP](http://www.wampserver.com/en/) | 42MB | ✔? | Windows |
-| [XAMPP](https://www.apachefriends.org/) | 126MB | ✔ | Multi |
+| Software | DL Size | System |
+| -------- | ------- | :----: |
+| [WAMP](http://www.wampserver.com/en/) | 42MB | Windows |
+| [XAMPP](https://www.apachefriends.org/) | 126MB | Multi |
 
 [List of Apache–MySQL–PHP packages.](//wikipedia.org/wiki/List_of_Apache%E2%80%93MySQL%E2%80%93PHP_packages) (Wikipedia)
 
