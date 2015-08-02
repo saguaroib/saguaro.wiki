@@ -13,14 +13,14 @@ Recommended setup:
 
  - *LAMP Stack* does not include GD (*php5-gd*) by default.
 
-VirtualBox Alternatives: (standalone)
+VirtualBox alternatives: (standalone)
 ----
 | Software | DL Size | System |
 | -------- | ------- | :----: |
 | [WAMP](http://www.wampserver.com/en/) | 42MB | Windows |
 | [XAMPP](https://www.apachefriends.org/) | 126MB | Multi |
 
-[List of Apache–MySQL–PHP packages.](//wikipedia.org/wiki/List_of_Apache%E2%80%93MySQL%E2%80%93PHP_packages) (Wikipedia)
+- [List of Apache–MySQL–PHP packages.](//wikipedia.org/wiki/List_of_Apache%E2%80%93MySQL%E2%80%93PHP_packages) *(Wikipedia)*
 
 
 VirtualBox tips:
