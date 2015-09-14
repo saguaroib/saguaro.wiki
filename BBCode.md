@@ -13,10 +13,11 @@ BBCode functionality is available from the included [_core/general/bbcode.php](/
 ``[u]underlined[/u]``  
 Underlines the surround text.
 
-``[spoiler]spoiler[/spoiler]``  
+``[spoiler]you can't see this until you hover![/spoiler]``  
 Hides the surrounded text until hovered over.
 
-``[color=red]colors[/color]``  
+``[color=red]red text[/color]`` 
+``[color=#0000FF]blue text[/color]``  
 Modifies the color of the surrounded text.
 
 ``[s]strike[/s]``  
@@ -30,6 +31,9 @@ Makes the surround text clearly noticeable.
 
 ``[youtube]http://www.youtube.com/watch?v=fgtxb9yBggc[/youtube]``  
 Embeds a YouTube video into the post.
+
+Some available processors may not be listed above.    
+To see all available processors, see [_core/general/bbcode.php](//github.com/spootTheLousy/saguaro/blob/master/_core/general/bbcode.php).
 
 Making your own BBCode processors
 ----
