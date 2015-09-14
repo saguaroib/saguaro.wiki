@@ -16,7 +16,7 @@ Underlines the surround text.
 ``[spoiler]you can't see this until you hover![/spoiler]``  
 Hides the surrounded text until hovered over.
 
-``[color=red]red text[/color]`` 
+``[color=red]red text[/color]``    
 ``[color=#0000FF]blue text[/color]``  
 Modifies the color of the surrounded text.
 
