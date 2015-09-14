@@ -47,4 +47,5 @@ Making your own BBCode processors
   - The index's key (left side) is the expression and the value (right) is the substitution.
 3. Have fun.
 
-Developers who would like to leverage the BBCode class do not need to modify the class. Simply load and initialize the class as normal and modify `$processors` during runtime.
+Developers who would like to leverage the BBCode class do not need to modify it!    
+Simply load and initialize the class as normal and modify `$processors` during runtime.
