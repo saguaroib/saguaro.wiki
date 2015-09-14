@@ -46,3 +46,5 @@ Making your own BBCode processors
 2. Scroll to bottom of the `$processors` array, which contains pre-existing processors.
   - The index's key (left side) is the expression and the value (right) is the substitution.
 3. Have fun.
+
+Developers who would like to leverage the BBCode class do not need to modify the class. Simply load and initialize the class as normal and modify `$processors` during runtime.
