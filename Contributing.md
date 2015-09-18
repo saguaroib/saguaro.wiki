@@ -8,8 +8,8 @@ We currently use the [PSR-1](//www.php-fig.org/psr/psr-2/) style for formatting.
  - If you need help with this feel free to ask.
 - Intended usage of `' '` and `" "` for strings.
  - PHP treats single- and double-quotes differently.
- - Double-quotes evaluate variables in strings: `"'ello $name!"`.
- - Single-quotes do not and you don't have to escape double-quotes: `'That's what "she" said.'`
+ - Double-quotes evaluate variables in strings: `"'ello $name!\r\n"`.
+ - Single-quotes do not and you don't have to escape double-quotes: `'That's what "she" said.\r\n'`
  - Use single-quotes as much as possible. A majority of the old code was escaped double-quotes wrapped in double-quotes without using variable evaluation.
 
 That's literally it so far.
