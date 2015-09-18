@@ -15,6 +15,7 @@ We currently use the [PSR-1](//www.php-fig.org/psr/psr-2/) style for formatting.
 That's literally it so far.
 
 #Pull requests
+
 Things that will get rejected:
 - Excessive amount of modifications done to *imgboard.php*.
  - There may be a valid reason for it but it could probably also still work if relocated.
@@ -23,13 +24,14 @@ Things that will get rejected:
 - `include*` and `require*` statements that don't respect the config's directory settings.
  - This is to ease future multi-board installations.
 
-#These contribution conditions are too difficult!
-They're really not.
+#Contributing is too difficult!
+
+It's really not.
 
 It may seem arbitrary at first but by abiding to these conditions it improves code readability and modifications for everyone, not just the person who made it.
 
 While the current structure may not be the most optimized, over time it can only get better.
 
 #Resources
-- [PHP: Classes and Objects (OOP)](//php.net/manual/en/language.oop5.php)
-- 
+
+ - [PHP: Classes and Objects (OOP)](//php.net/manual/en/language.oop5.php)
