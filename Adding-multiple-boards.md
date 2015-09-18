@@ -4,7 +4,8 @@ There are three primary ways to do this:
  - One board is a single-board install and the rest are multi-board installs that use its files.
  - All boards are multi-installs and use a centralized location
 
-### Single + Multi
+Single + Multi
+----
 1. Set up a normal [single-board installation](https://github.com/spootTheLousy/saguaro/wiki/Installing).
 2. Set up each multi-board install you want to use:
  - Copy everything other than the **_core/** folder into the desired folder.
@@ -15,7 +16,8 @@ There are three primary ways to do this:
  - Run *imgboard.php*.
  - Repeat as needed.
 
-### Multi + Centralized
+Multi + Centralized
+----
 1. Place the **_core/** folder somewhere accessible, or not.
 2. Set up each multi-board install you want to use:
  - Copy everything other than the **_core/** folder into the desired folder.
