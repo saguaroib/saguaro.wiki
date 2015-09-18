@@ -23,6 +23,7 @@ Things that will get rejected:
  - **thread/thread.php** to generate entire thread HTML.
  - **thread/post.php** to generate individual post HTML.
 - `include*` and `require*` statements that don't respect the config's directory settings.
+ - **Especially** *CORE_DIR*.
  - This is to ease future multi-board installations.
 
 #Contributing is too difficult!
