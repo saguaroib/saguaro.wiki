@@ -11,7 +11,7 @@ Single + Multi
  - Copy everything other than the **_core/** folder into the desired folder.
  - Modify *PREFIX* in that folder's *config.php* to something unique to not conflict with other installs.
  - Modify *CORE_DIR* in that folder's *config.php* to point to the single-board's **_core/** folder.
- - Other shared directories, ending in *_DIR*, not tested in *test.php* may have to be modified also/
+ - Other shared directories, ending in *_DIR*, not tested in *test.php* may have to be modified also.
  - Run *test.php* to see if it finds the **_core/** folder.
  - Run *imgboard.php*.
  - Repeat as needed.
@@ -23,7 +23,7 @@ Multi + Centralized
  - Copy everything other than the **_core/** folder into the desired folder.
  - Modify *PREFIX* in that folder's *config.php* to something unique to not conflict with other installs.
  - Modify *CORE_DIR* in that folder's *config.php* to point to the single **_core/** folder.
- - Other shared directories, ending in *_DIR*, not tested in *test.php* may have to be modified also/
+ - Other shared directories, ending in *_DIR*, not tested in *test.php* may have to be modified also.
  - Run *test.php* to see if it finds the **_core/** folder.
  - Run *imgboard.php*.
  - Repeat as needed.
