@@ -16,6 +16,9 @@ That's literally it so far.
 
 #Pull requests
 
+Labeling convention:
+- [version number] - Brief description of major changes
+
 Things that will get rejected:
 - Excessive amount of modifications done to *imgboard.php*.
  - There may be a valid reason for it but it could probably also still work if relocated.
