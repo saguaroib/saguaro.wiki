@@ -1,6 +1,7 @@
 There are three primary ways to do this:
- - Each board is a single-board install, nothing new here and you don't need this page to do it.
-  - Just follow the [basic installation instructions](https://github.com/spootTheLousy/saguaro/wiki/Installing)  for each board.
+ - Each board is a single-board install.
+  - Nothing new here and you don't need this page to do it.
+  - Just follow the [installation instructions](https://github.com/spootTheLousy/saguaro/wiki/Installing)  for each board.
  - One board is a single-board install and the rest are multi-board installs that use its files.
  - All boards are multi-installs and use a centralized location
 
