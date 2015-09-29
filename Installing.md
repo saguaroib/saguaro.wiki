@@ -1,5 +1,5 @@
 - Properly set up [config.php](//github.com/spootTheLousy/saguaro/blob/master/config.php), ensuring there are no undefined (*CHANGEME*) values.
- - If a value requires a quote (") escape it as `\"` or wrap the value in single quotes: `'"potato"'`.
+ - If a value requires a double-quote (") escape it as `\"` or wrap the value in single-quotes: `'"potato"'`. Likewise for single-quote (').
 - Access *test.php* from your web browser to begin installation which will:
  - Test your versions of PHP, GD, and MySQL.
  - Create the working MySQL database and tables for storing information.
