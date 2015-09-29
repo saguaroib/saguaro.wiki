@@ -3,4 +3,5 @@
 - Access *test.php* from your web browser to begin installation which will:
  - Test your versions of PHP, GD, and MySQL.
  - Create the working MySQL database and tables for storing information.
- - Create additional working folders in the same directory.
+ - Create additional working folders in the same directory and ensure they have proper permissions.
+- If all went well, access *imgboard.php* to generate the board.
