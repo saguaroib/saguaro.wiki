@@ -23,7 +23,7 @@ Things that will get rejected:
 - Excessive amount of modifications done to *imgboard.php*.
  - There may be a valid reason for it but it could probably also still work if relocated.
 - Classes replicating functionality of others. Extend when possible. Examples:
- - **thread/thread.php** to generate entire thread HTML.
+ - **thread/thread.php** to generate entire thread HTML, which uses:
  - **thread/post.php** to generate individual post HTML.
 - `include*` and `require*` statements that don't respect the config's directory settings.
  - **Especially** *CORE_DIR*.
