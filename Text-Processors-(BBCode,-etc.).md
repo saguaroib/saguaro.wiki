@@ -8,14 +8,8 @@ At the time of writing, Saguaro has two available text processors:
 
 To see all available text processors, [click here.](//github.com/spootTheLousy/saguaro/blob/master/_core/general/text_process)
 
+Making your own
 ----
-
-``[b]bold[/b]`` **Makes the surrounded text bold.**    
-``[i]italicized[/i]`` *Italicizes the surrounded text.*    
-``[u]underlined[/u]`` Underlines the surround text.    
-``[spoiler]you can't see this until you hover![/spoiler]`` Hides the surrounded text until hovered over.    
-``[size=1]resized (use 1-9)[/size]`` Resizes the surrounded text, on a scale of 1 to 9.    
-``[quote]quote[/quote]`` Makes the surround text clearly noticeable.      
-``[youtube]http://www.youtube.com/watch?v=fgtxb9yBggc[/youtube]`` Embeds a YouTube video into the post.    
-``[s]strike[/s]`` ~~Strikes through the surrounded text.~~    
-``[color=red]red text[/color]`` ``[color=#0000FF]blue text[/color]`` Modifies the color of the surrounded text.
+ - Use BBCode or Markdown as a template.
+ - Extend the **TextProcessor** class from the same folder.
+ - Use valid [PCRE.](//php.net/manual/en/book.pcre.php)
