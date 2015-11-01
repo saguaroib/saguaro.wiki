@@ -9,7 +9,7 @@ There are three primary ways to do this:
 
 Single + Multi
 ----
-1. Set up a normal [single-board installation](https://github.com/spootTheLousy/saguaro/wiki/Installing).
+1. Set up a normal [[single-board installation|Installing]].
 2. Set up each multi-board install you want to use:
  - Copy everything other than the **_core/** folder into the desired folder.
  - Modify *PREFIX* in that folder's *config.php* to something unique to not conflict with other installs.
