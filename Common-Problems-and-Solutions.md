@@ -1,6 +1,6 @@
 If you are unable to diagnose or find the cause of a problem:
  - Enable *DEBUG_MODE* in Saguaro's config file.
- - Check your web server logs, especially for errors. ([Apache](https://httpd.apache.org/docs/1.3/logs.html#errorlog), [Errors](https://httpd.apache.org/docs/1.3/logs.html#errorlog))
+ - Check your web server logs, especially for errors. ([Apache](https://httpd.apache.org/docs/1.3/logs.html) / [Errors](https://httpd.apache.org/docs/1.3/logs.html#errorlog))
   - PHP errors will be logged here too.
 
 ----
