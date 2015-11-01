@@ -1,0 +1,5 @@
+- If upgrading from a version before **1/1/2015**:
+ - Do this.
+ - This happens.
+ - Support for this was dropped.
+ - This behaves differently.
