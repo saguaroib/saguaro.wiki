@@ -1,14 +1,14 @@
 Basics
 ----
 - [[Installing|Installing]]
+ - [[Upgrade Path|Upgrade-Path]]
 - [[Common Problems and Solutions|Common-Problems-and-Solutions]]
 
 Advanced
 ----
 - [[Translations|Translations]]
 - [[Adding multiple boards|Adding-multiple-boards]]
-- [[Creating your board list|Creating-your-board-list]]
-- [[Upgrade Path|Upgrade-Path]]
+ - [[Creating your board list|Creating-your-board-list]]
 - [[Administration Permissions|Administration-Permissions]]
 
 Specifics
