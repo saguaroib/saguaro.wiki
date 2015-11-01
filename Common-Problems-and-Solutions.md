@@ -7,6 +7,9 @@ We will **not** provide assistance for solutions provided on this page, as they 
 
 ----
 
+***P:*** I recently upgraded to a new version and some/everything is broken!    
+***S:*** Refer to the [Upgrade Path](https://github.com/spootTheLousy/saguaro/wiki/Upgrade-Path) page.
+
 ***P:*** I increased *MAX_KB* in the config, but large uploaded files are still rejected.    
 ***S:*** Increase the [upload-max-filesize](//php.net/manual/en/ini.core.php#ini.upload-max-filesize) and [post-max-size](//php.net/manual/en/ini.core.php#ini.post-max-size) Core Directives in your PHP configuration file or add the following to *.htaccess*:
 
