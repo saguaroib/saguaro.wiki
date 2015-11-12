@@ -17,3 +17,10 @@ We will **not** provide assistance for solutions provided on this page, as they 
 php_value post_max_size 8M
 php_value upload_max_filesize 6M
 ````
+
+----
+
+***P:*** Whenever I visit `http://mysite.com/board/catalog`, it says my catalog can't be found!
+***S:*** Make sure your `.htaccess_sample` in your board dir is updated and has been renamed to `.htaccess` for it to carry out the rewrite properly. [Read the comments here to get more information on this](https://github.com/spootTheLousy/saguaro/pull/150).
+
+----
