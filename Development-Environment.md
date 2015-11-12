@@ -1,10 +1,18 @@
+General:
+----
+- We mainly use and prioritize Apache, MySQL, and PHP (Linux optional).
+ - Ensure your environment utilizes Apache-specific files (like *.htaccess*) properly while testing.
+ - If developing for other web servers, keep in mind your contributions may need explaining.
+- While potential users may use Saguaro on a more restricted hosting platform, assume and develop as if full system access (e.g. [WebM](https://github.com/spootTheLousy/saguaro/blob/master/_core/regist/process/video.php)) is available.
+ - Contributions can eventually be tailored down/disabled to support restricted platforms.
+
 Recommended setup:
 ----
 - [VirtualBox](https://www.virtualbox.org/) or similar.
  - Portable
 - One of the following:
 
-| Distro | DL Size | Automated | GUI (default) | Support |    
+| Distro | DL Size | Automated  | GUI (default)     | Support |    
 | ------ | ------- | :--------: | :---------------: | :-----: |
 | [Ubuntu Server](http://www.ubuntu.com/download/server) | 580MB | ✔ | ✘ | [✔](http://www.ubuntu.com/download/server) |
 | [LAMP Stack](https://www.turnkeylinux.org/lampstack) | 204MB | ✔ | ✔ | [✔](http://www.turnkeylinux.org/docs/automatic-security-updates) |
