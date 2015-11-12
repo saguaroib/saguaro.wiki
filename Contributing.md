@@ -40,7 +40,7 @@ While the current structure may not be the most optimized, over time it can only
 #General coding principles
  - [Avoid a God object](//en.wikipedia.org/wiki/God_object) (old saguaro)
   - Generally **avoiding** *imgboard.php* and effectively utilizing classes is enough.
- - [Don't Repeat Yourself (DRY)](/en.wikipedia.org/wiki/Don't_repeat_yourself)
+ - [Don't Repeat Yourself (DRY)](//en.wikipedia.org/wiki/Don't_repeat_yourself)
   - Loops, loops using classes, loops. So many loops. Also accessible classes. And loops.
 
 #Resources
