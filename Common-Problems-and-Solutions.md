@@ -1,8 +1,11 @@
 If you are unable to diagnose or find the cause of a problem:
+ - Update to the [latest version!](https://github.com/spootTheLousy/saguaro/archive/master.zip)
+  - Backup the old files if needed.
+  - Partial updating (like just *_core*) is ***not recommended!*** Update everything!
  - Enable *DEBUG_MODE* in Saguaro's config file.
  - Check your web server logs, especially for errors. ([Apache](https://httpd.apache.org/docs/1.3/logs.html) / [Errors](https://httpd.apache.org/docs/1.3/logs.html#errorlog))
   - PHP errors may also be logged here.
-  - These are useful when posting issues not covered here.
+  - These are useful when posting [new issues](https://github.com/spootTheLousy/saguaro/issues) not covered here.
 
 We will **not** provide assistance for solutions provided on this page, as they are outside the scope of the project.
 
