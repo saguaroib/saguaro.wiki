@@ -6,7 +6,7 @@ If upgrading, refer to [Upgrade Path](https://github.com/spootTheLousy/saguaro/w
  - Important settings are near the top, decreasing in priority/severity as you go down.
  - Ensure there are no undefined (*CHANGEME*) values.
  - If a value requires a double-quote (`"`) escape it as `\"` or wrap the value in single-quotes: `'"potato"'`. Likewise for single-quote (`'`).
-- Access *test.php* from your web browser to begin installation which will:
+- Access *test.php* from your web browser to begin installation.
  - This will perform a lot of automated actions based on your config:
  - Test your versions of PHP, GD, and MySQL.
  - Create the working MySQL database and tables for storing information.
