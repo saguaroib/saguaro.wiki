@@ -2,10 +2,15 @@ If upgrading, refer to [Upgrade Path](https://github.com/spootTheLousy/saguaro/w
 
 ----
 
-- Properly set up [config.php](//github.com/spootTheLousy/saguaro/blob/master/config.php), ensuring there are no undefined (*CHANGEME*) values.
- - If a value requires a double-quote (") escape it as `\"` or wrap the value in single-quotes: `'"potato"'`. Likewise for single-quote (').
+- Properly set up [config.php](//github.com/spootTheLousy/saguaro/blob/master/config.php)
+ - Important settings are near the top, decreasing in priority/severity as you go down.
+ - Ensure there are no undefined (*CHANGEME*) values.
+ - If a value requires a double-quote (`"`) escape it as `\"` or wrap the value in single-quotes: `'"potato"'`. Likewise for single-quote (`'`).
 - Access *test.php* from your web browser to begin installation which will:
+ - This will perform a lot of automated actions based on your config:
  - Test your versions of PHP, GD, and MySQL.
  - Create the working MySQL database and tables for storing information.
  - Create additional working folders in the same directory and ensure they have proper permissions.
+ - On the first run, if everything is okay you should only see `SUCCESS` next to each item. If there are errors (`FAILED`) modify your config accordingly and run it again.
+ - For security, you need to delete the *.test_lockout* file in the same folder as *test.php* to run it again.
 - If all went well, access *imgboard.php* to generate the board.
