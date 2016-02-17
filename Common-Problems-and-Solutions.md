@@ -11,6 +11,9 @@ We will **not** provide assistance for solutions provided on this page, as they 
 
 ----
 
+***P:*** When I go to *test.php* all I get is a white screen!
+***S:*** Delete the *.test_lockout* file in the same folder as it. If you can't see, enable hidden files.
+
 ***P:*** I recently upgraded to a new version and some/everything is broken!    
 ***S:*** Refer to the [Upgrade Path](https://github.com/spootTheLousy/saguaro/wiki/Upgrade-Path) page.
 
