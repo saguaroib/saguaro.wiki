@@ -2,8 +2,7 @@ For an installation of Saguaro to support WebMs (file info and thumbnail generat
  - The server must have libav/avconv (`libav-tools`) installed.
  - The user Saguaro runs under must be able to use `avconv` and `avprobe` via `exec()`.
 
-There are two *primary* ways to check if your server allows Saguaro to support WebMs:
- - Access Saguaro's *test.php*.
+There is one *primary* way to check if your server allows Saguaro to support WebMs (other than throwing one at it):
  - Access the server's command line and run either `avconv` or `avprobe` and check for an output.
 
 If your server does not have libav installed, consult your provider.    
