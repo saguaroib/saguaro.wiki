@@ -14,5 +14,9 @@ If your server does not have libav installed, consult your provider.
 **Q:** Why not support FFmpeg?    
 **A:** FFmpeg is being rapidly deprecated to the point that even its original programs `ffmpeg` and `ffprobe` actually proxy to their libav counterparts.
 
+In the case this isn't true (or the war between the two never ends), you (yes, ***you!***) can be the savior to add FFmpeg support. Or support for any other video processing solution!
+
+[[Start here!|Contributing]]
+
 **Q:** The server has libav, but WebMs still aren't supported?    
 **A:** Most likely a bug, submit an issue.
