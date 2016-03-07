@@ -1,4 +1,4 @@
-#Standards:
+#Standards
 
 We currently use the [PSR-1](//www.php-fig.org/psr/psr-2/) style for formatting. Or try to.
 
