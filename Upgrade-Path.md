@@ -17,4 +17,5 @@ As of **[February 22nd, 2016](//github.com/spootTheLousy/saguaro/commit/c0b65681
  - One column was removed and two were added in the post table, breaking legacy support.
  - Manually removing the `root` column and adding the `last` and `modified` columns *should* bring new boards forward.
   - Please provide a SQL modify query to do this.
+  - Columns: `last int, modified TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`
  - Without the above fixes, old boards will not work.
