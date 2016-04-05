@@ -27,10 +27,12 @@ Post information is stored in one table per board.  Otherwise, all tables genera
 ### Load handling <a name="traffic">
 When `UPDATE_THROTTLING` and `CACHE_TTL` options are set in the config, Saguaro makes use of the `rebuildqueue` SQL table to stagger page rebuilding. This is a nifty feature that can be useful for high load, disk intensive environments. Saguaro makes use of a timestamp file as a reference for tracking the modification time of an index or thread page. If the difference between the last modification time and the current time is less than or equal to the update throttle setting, saguaro decides how to proceed in one of two scenarios:
 
-a) The post data is normally inserted into the post table, but the thread html file is not updated to show the post. The user is given the `Your post may not appear immediately` message, the post number is added to the rebuildqueue and the actual thread rebuilding is not executed until another post is made.  The queued post is included in the rebuild that was requested by the latest post, and the page is considered current.
+_a) The post data is normally inserted into the post table, but the thread html file is not updated to show the post. The user is given the `Your post may not appear immediately` message, the post number is added to the rebuildqueue and the actual thread rebuilding is not executed until another post is made.  The queued post is included in the rebuild that was requested by the latest post, and the page is considered current._
+
 or
-b) The post data is inserted into the post table, and since the time difference WAS greater than the update throttle, the thread HTML is updated to contain the new post, along with any other posts that were waiting to
-be added to the page in the queue.
+
+_b) The post data is inserted into the post table, and since the time difference WAS greater than the update throttle, the thread HTML is updated to contain the new post, along with any other posts that were waiting to_
+_be added to the page in the queue._
 
 wow i hope that makes sense
 
