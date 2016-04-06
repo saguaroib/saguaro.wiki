@@ -12,9 +12,6 @@ A majority of SQL table changes that break legacy support can theoretically can 
 As of **[April 4th, 2016](https://github.com/spootTheLousy/saguaro/commit/06c492698bfe3be3e2dde8b4ab08cffc3116ebb2)**:
 
 - All post tables from older versions of saguaro must be updated manually:   
-- **Posts table**:
- - Rename `root` column to `modified`
- - Insert a INT column called `last` after `permasage` column and before `modified` column named
 - **Ban table**
  - Rebuilt entirely
 - `config.php` must be replaced entirely
