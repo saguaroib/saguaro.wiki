@@ -2,6 +2,7 @@
 
 We currently use the [PSR-1](//www.php-fig.org/psr/psr-2/) style for formatting. Or try to.
 
+- Use spaces (4+ preferred) instead of tabs for indentation.
 - Avoid working on *imgboard.php*, except when needed (such as loading a class).
  - This was a huge change to improve clarity and modifications, we don't need to go back to a 3000 line file.
 - Do most of your heavy lifting from a class, and use preexisting ones when possible.
