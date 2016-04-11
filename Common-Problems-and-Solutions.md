@@ -1,5 +1,5 @@
 If you are unable to diagnose or find the cause of a problem:
- - Update to the [latest version!](https://github.com/spootTheLousy/saguaro/archive/master.zip)
+ - Update to the [latest version.](https://github.com/spootTheLousy/saguaro/archive/master.zip)
   - Backup the old files if needed.
   - Partial updating (like just *_core*) is ***not recommended!*** Update everything!
  - Enable *DEBUG_MODE* in Saguaro's config file.
@@ -16,7 +16,7 @@ We will **not** provide assistance for most solutions provided on this page, as 
 
 ***P:*** I recently upgraded to a new version and some/everything is broken!    
 ***S:*** Refer to the [Upgrade Path](https://github.com/spootTheLousy/saguaro/wiki/Upgrade-Path) page.    
-Also keep in mind, the imageboard is never 100% stable or bug free. We strive for it though.
+Also keep in mind, the software is never 100% stable or bug free. We strive for it though.
 
 ***P:*** I increased *MAX_KB* in the config, but large uploaded files are still rejected.    
 ***S:*** Increase the [upload-max-filesize](//php.net/manual/en/ini.core.php#ini.upload-max-filesize) and [post-max-size](//php.net/manual/en/ini.core.php#ini.post-max-size) Core Directives in your PHP configuration file or add the following to *.htaccess*:
