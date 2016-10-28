@@ -2,10 +2,12 @@ If upgrading, refer to [Upgrade Path](https://github.com/spootTheLousy/saguaro/w
 
 ----
 
-- Properly set up [config.php](//github.com/spootTheLousy/saguaro/blob/master/config.php)
+- Properly set up [config.php](//github.com/spootTheLousy/saguaro/blob/master/config.php) by editing it in a text editor
  - Important settings are near the top, decreasing in priority/severity as you go down.
  - Ensure there are no undefined (*CHANGEME*) values.
  - If a value requires a double-quote (`"`) escape it as `\"` or wrap the value in single-quotes: `'"potato"'`. Likewise for single-quote (`'`).
+- Set up user accounts in *test.php* by using a text editor.
+ - They are located near the top of the file, [Example.](//github.com/spootTheLousy/saguaro/blob/61c495d3529a37cc8f2e0d90608dc545e73e27b2/test.php#L17-L20)
 - Access *test.php* from your web browser to begin installation.
  - This will perform a lot of automated actions based on your config:
  - Test your versions of PHP, GD, and MySQL.
